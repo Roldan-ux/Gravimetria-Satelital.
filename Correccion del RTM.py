@@ -9,8 +9,8 @@ representación geológica real del suelo.
 
 en otras palabras, el modelo RTM es un modelo matemático que se ajusta a los valores reales, pero no deja de ser una 
 representacion artificial. Por lo tanto, se elimina este efecto gravimétrico al mapa de la corrección de aire libre
-(Mapa de gravedad aire libre en el repertorio), con el proposito de obtener la representacion espacial de la gravedad
-real. 
+(Mapa de gravedad aire libre en el repertorio), con el proposito de obtener unicamente la representacion espacial de
+la gravedad real. 
 
 Los datos gravimétricos del modelo del terreno residual se obtienen mediante el siguiente enlace: 
 https://ddfe.curtin.edu.au/gravitymodels/ERTM2160/data/dg/ 
