@@ -1,3 +1,22 @@
+'''
+La base de datos satelitales (GGMplus) presenta un modelo del campo gravitacional incorporando 
+datos gravimétricos  satelitales (GRACE y GOCE), datos gravimétricos  obtenidos del EGM2008 y 
+efectos gravitacionales generados por la geologia local, derivado del modelo del terreno residual (RTM) 
+
+El modelo RTM le aporta una imagen de alta resolución a los datos de GGMplus, sin embargo, al estar incorporado se muestran 
+solo los efectos gravitacionales de las características topográficas del terreno, no la 
+representación geológica real del suelo. 
+
+en otras palabras, el modelo RTM es un modelo matemático que se ajusta a los valores reales, pero no deja de ser una 
+representacion artificial. Por lo tanto, se elimina este efecto gravimétrico al mapa de la corrección de aire libre
+(Mapa de gravedad aire libre en el repertorio), con el proposito de obtener la representacion espacial de la gravedad
+real. 
+
+Los datos gravimétricos del modelo del terreno residual se obtienen mediante el siguiente enlace: 
+https://ddfe.curtin.edu.au/gravitymodels/ERTM2160/data/dg/ 
+'''
+
+
 import numpy as np
 import rasterio
 import matplotlib.pyplot as plt
