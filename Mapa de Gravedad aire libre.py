@@ -1,5 +1,27 @@
-'''Para leer los detalles del codigo, deplegar el texto oculto en el boton de tres puntos horizontales (...) 
-   en la parte superior. 
+'''Este código delimita y extrae datos gravimétricos correspondientes a un área de interés. Para ello, es necesario conocer las coordenadas de Longitud (máxima, mínima) y 
+Latitud (máxima, mínima) en decimales. En dicho código se muestran las coordenadas correspondientes al complejo volcánico Telica, ubicado en el departamento de León, Nicaragua. 
+
+Antes de ejecutar, es necesario el siguiente orden en la carpeta de trabajo:
+
+| Carpeta principal
+   |---> __pycache__(subcarpeta) 
+   |        |-->data.cpython-312 (archivo de Python compilado)
+   |
+   |---> dg(subcarpeta) 
+            |--> Archivos binarios (.dg) 
+   |
+   | * demás  códigos en la carpeta principal*
+
+La subcarpeta "__pycache__" se encuentra disponible con el archivo de python en el repositorio.
+
+En la subcarpeta "dg", se almacenan los archivos binarios que contienen valores de perturbación gravimétrica expresados en mGal y el alchivo de texto que genera el codigo (las
+columnas X,Y,Z corresponden a longitud, latitud y valor de gravedad, respectivamente). Los archivos binarios contienen información espacial por cuadricula geográfica, por lo cual, proporcionan 
+datos gravimétricos de entrada para una región que incluye el sitio de interés, el cual es recortado y extraído utilizando el código adjunto. Es importante que las coordenadas 
+establecidas por el usuario se encuentren en el rango del archivo dg. 
+
+Estos archivos están organizados y pueden ser descargados gratuitamente desde la base de datos GGMplus (Global Gravity Model plus) usando el siguiente enlace: https://ddfe.curtin.edu.au/models/GGMplus/data/dg/
+
+Versión de Python utilizada:  Python 3.12 (64-bit)
 '''
 import matplotlib.pyplot as plt
 from data import generateData
