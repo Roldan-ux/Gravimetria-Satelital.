@@ -1,3 +1,6 @@
+'''Para leer los detalles del codigo, deplegar el texto oculto en el boton de tres puntos horizontales (...) 
+   en la parte superior. 
+'''
 import matplotlib.pyplot as plt
 from data import generateData
 import numpy as np
