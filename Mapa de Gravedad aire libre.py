@@ -20,7 +20,7 @@ facX = 1.0;
 facY = 1.0;
 method = 'cubic'
 
-# ya con X, Y, Z puede guardarlos o trabajarlos aca
+
 X, Y, Z = generateData("gravity", minlon1, maxlon1, minlat1, maxlat1, facX, facY, method, path_basis)
 
 fig, ax = plt.subplots()
