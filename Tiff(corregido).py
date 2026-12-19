@@ -1,3 +1,12 @@
+'''
+El código mostrado tiene como función crear un archivo TIF utilizando los datos obtenidos en formato txt a partir del script nombrado: Mapa de Gravedad aire libre.
+Este código se encarga de crear y mostrar visualmente la distribución espacial de las anomalías gravimétricas (corrección de aire libre). 
+
+El valor de la gravedad medida en un punto disminuirá en función de la altura en la que se encuentra debido a que mientras mayor altura exista, mayor distancia
+habrá entre dicho punto y el centro de masa de la tierra. La corrección de aire libre corrige ese efecto generado por la altura. Calcula matemáticamente el valor 
+que se obtendría si se trasladara el punto de medición hacia el punto de referencia (nivel del geoide o nivel medio del mar). 
+
+'''
 import numpy as np
 import geopandas as gpd
 import pandas as pd
